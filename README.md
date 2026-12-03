@@ -4,7 +4,7 @@ WayFinder points your phone's camera at the path ahead and **speaks** where it's
 
 **Live demo:** https://kenkaneki132.github.io/wayfinder/ (camera mode on phones; "Analyze a photo" works anywhere)
 
-> **Inspiration:** [Shepherd](https://stanforddaily.com/2026/02/15/12th-annual-treehacks/), the TreeHacks 2026 grand-prize winner, is a motorized smart cane that uses computer vision to detect obstacles and steer visually impaired users. WayFinder explores the same problem with **zero hardware**: just the phone you already carry. It is an independent project and shares no code with Shepherd.
+> **Why I built this:** Walking across campus during a semester of construction detours, I watched a student with a white cane get stuck at a fenced-off sidewalk that had not been there the day before. A cane finds what is underfoot, but not the barrier, the parked scooter or the person a few steps ahead. Most of us already carry a phone with a good camera, so I wanted to see whether that phone alone, with no extra hardware and no internet connection, could describe the path ahead in a few spoken words.
 
 ## Features
 
